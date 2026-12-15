@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scam Simulator — BAIT</title>
+  <link rel="stylesheet" href="../css/design-system.css?v=4">
+  <script src="../js/theme.js"></script>
+</head>
+<body>
+<header class="navbar">
+  <div class="navbar-inner">
+    <a href="../index.html" class="navbar-brand">
+      <div class="brand-logo">B</div>
+      <div class="brand-name"><span>B</span>AIT</div>
+    </a>
+    <div class="navbar-actions">
+      <select class="lang-select" data-lang-select aria-label="Language">
+        <option value="en">EN</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिंदी</option>
+      </select>
+      <button class="icon-btn theme-toggle-btn" type="button" aria-label="Toggle theme"></button>
+      <button class="icon-btn hamburger" type="button" data-sidebar-toggle aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="dashboard-layout">
+  <aside class="sidebar" aria-label="Workspace navigation">
+    <a href="../index.html" class="sidebar-brand">
+      <span class="sidebar-brand-mark">B</span>
+      <span>BAIT Security</span>
+    </a>
+    <span class="sidebar-section-label">Workspace</span>
+    <a href="./dashboard.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      <span data-i18n="dash.overview">Overview</span>
+    </a>
+    <a href="./analyzer.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <span data-i18n="nav.analyzer">Scam Analyzer</span>
+    </a>
+    <a href="./simulator.html" class="sidebar-item active">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+      <span data-i18n="nav.simulator">Scam Simulator</span>
+    </a>
+    <a href="./skills.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+      <span data-i18n="skills.title">My Skills</span>
+    </a>
+    <a href="./learn.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span data-i18n="nav.learn">Learn</span>
+    </a>
+    <a href="./progress.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      <span data-i18n="progress.title">My Progress</span>
+    </a>
+    <a href="./settings.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9c.26.6.77 1.05 1.39 1.18l.12.02H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      <span data-i18n="settings.title">Settings</span>
+    </a>
+    <div class="sidebar-spacer"></div>
+    <div class="sidebar-footer nav-show-auth hidden">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar" id="user-avatar">?</div>
+        <span class="sidebar-username" id="user-name">User</span>
+      </div>
+      <a href="#" class="sidebar-item" data-logout>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        <span data-i18n="nav.logout">Logout</span>
+      </a>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="dashboard-shell">
+      <header class="page-header">
+        <div>
+          <h1 data-i18n="sim.title">Scam Simulator</h1>
+          <p>Evaluate realistic digital fraud scenarios and build safer response instincts.</p>
+        </div>
+        <span class="badge badge-neutral">10 Guided Scenarios</span>
+      </header>
+
+      <!-- Intro State -->
+      <section id="sim-intro" class="panel" style="max-width:720px">
+        <div class="panel-header">
+          <div>
+            <h2>Before You Begin</h2>
+            <p class="panel-subtitle">Review how scoring and feedback work across the practice set.</p>
+          </div>
+        </div>
+        <ul style="display:grid;gap:12px;margin-bottom:24px">
+          <li style="display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface-subtle);font-size:14px">
+            <span class="badge badge-orange">01</span>
+            <span>Read each fictional message carefully and inspect sender, link, and urgency signals.</span>
+          </li>
+          <li style="display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface-subtle);font-size:14px">
+            <span class="badge badge-orange">02</span>
+            <span>Select the safest response option card and submit to lock in your choice.</span>
+          </li>
+          <li style="display:flex;align-items:center;gap:10px;padding:12px 14px;border:1px solid var(--border);border-radius:var(--radius-sm);background:var(--surface-subtle);font-size:14px">
+            <span class="badge badge-success">03</span>
+            <span>Review immediate explanations, red flags, and recommended safe actions after every question.</span>
+          </li>
+        </ul>
+
+        <div id="auth-hint" class="alert alert-info hidden" style="margin-bottom:20px">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <span><a href="./login.html" style="font-weight:700;text-decoration:underline">Sign in</a> to save scenario scores to your skill assessment and progress history.</span>
+        </div>
+
+        <div style="display:flex;gap:12px;flex-wrap:wrap">
+          <button class="btn btn-primary btn-lg" type="button" onclick="startSimulation()" data-i18n="btn.startSimulation">Start Simulation</button>
+          <a href="./learn.html" class="btn btn-secondary btn-lg">Review Lessons First</a>
+        </div>
+      </section>
+
+      <!-- Active Simulation State -->
+      <section id="sim-active" class="hidden" style="display:flex;flex-direction:column;gap:20px">
+        <!-- Visible Progress Indicator -->
+        <div class="sim-progress-panel">
+          <div class="sim-progress-meta">
+            <span class="badge badge-dark" id="sim-progress">Scenario 1 of 10</span>
+            <span class="badge badge-success" id="sim-score">Score: 0</span>
+          </div>
+          <div class="skill-bar-track" aria-label="Simulation progress">
+            <div class="skill-bar-fill" id="progress-bar" style="width:0%"></div>
+          </div>
+        </div>
+
+        <!-- Clearly Bordered Question Panel -->
+        <article class="sim-question-panel" aria-labelledby="sc-title">
+          <div class="panel-header">
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <span class="badge badge-orange" id="sc-category"></span>
+              <span class="badge badge-neutral" id="sc-difficulty"></span>
+            </div>
+          </div>
+
+          <h2 id="sc-title" style="font-size:1.35rem;margin-bottom:8px"></h2>
+          <p id="sc-desc" style="font-size:0.95rem;margin-bottom:18px"></p>
+
+          <div class="scenario-message" id="sc-message" aria-label="Simulated suspicious message"></div>
+        </article>
+
+        <!-- Separate Bordered Option Cards -->
+        <div class="panel">
+          <div class="panel-header" style="margin-bottom:16px">
+            <div>
+              <h3>Choose Your Response</h3>
+              <p class="panel-subtitle">Select one option card below, then click Submit Answer.</p>
+            </div>
+          </div>
+
+          <div id="sc-options" class="options-stack" role="group" aria-label="Response choices"></div>
+          <p id="answer-hint" class="quiz-validation" role="alert"></p>
+
+          <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--border)">
+            <span class="text-xs text-muted">Evaluate sender identity, urgency, and link authenticity before choosing.</span>
+            <button class="btn btn-primary btn-lg" type="button" id="submit-btn" onclick="submitAnswer()" data-i18n="btn.submitAnswer">Submit Answer</button>
+          </div>
+        </div>
+
+        <!-- Feedback Panel -->
+        <div id="feedback" class="hidden">
+          <div class="panel" id="feedback-card">
+            <div class="panel-header">
+              <div style="display:flex;align-items:center;gap:10px">
+                <span id="fb-badge" class="badge"></span>
+                <h3 id="fb-label" style="margin:0"></h3>
+              </div>
+              <button class="btn btn-primary btn-lg" type="button" id="next-btn" onclick="nextScenario()" data-i18n="btn.nextScenario">Next Scenario</button>
+            </div>
+
+            <p id="fb-explanation" style="font-size:0.95rem;color:var(--text-primary)"></p>
+
+            <div class="sim-feedback-grid">
+              <div class="sim-feedback-box">
+                <h4 style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.05em;margin-bottom:10px" data-i18n="sim.warningSigns">Warning Signs</h4>
+                <ul id="fb-warnings" style="display:grid;gap:8px"></ul>
+              </div>
+              <div class="sim-feedback-box" style="background:var(--success-bg);border-color:var(--success-border)">
+                <h4 style="font-size:0.8rem;text-transform:uppercase;letter-spacing:0.05em;color:var(--success);margin-bottom:10px" data-i18n="sim.safeAction">Recommended Safe Action</h4>
+                <p id="fb-action" style="font-size:0.9rem;color:var(--text-primary);font-weight:500"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Completion State -->
+      <section id="sim-done" class="panel hidden" style="text-align:center;padding:48px 24px">
+        <span class="badge badge-success" style="margin-bottom:12px">Session Complete</span>
+        <h2 style="font-size:1.75rem;margin-bottom:16px" data-i18n="sim.completed">Simulation Complete</h2>
+        <div class="score-circle" style="margin:0 auto 20px" id="final-score-circle">0%</div>
+        <p style="font-size:1.15rem;font-weight:700;color:var(--text-primary);margin-bottom:6px" id="final-score-text"></p>
+        <p class="text-secondary mb-24" id="final-correct-text"></p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <a href="./skills.html" class="btn btn-primary btn-lg">View Skill Assessment</a>
+          <button class="btn btn-secondary btn-lg" type="button" onclick="location.reload()">Restart Simulation</button>
+          <a href="./learn.html" class="btn btn-outline btn-lg">Browse Lessons</a>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<script src="../js/i18n.js?v=4"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/nav.js"></script>
+<script>
+let scenarios = [];
+let currentIdx = 0;
+let totalScore = 0;
+let correctCount = 0;
+let selectedOption = null;
+let answered = false;
+const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E'];
+
+(function initUserBadge() {
+  const user = auth.getUser();
+  if (user) {
+    const avatar = document.getElementById('user-avatar');
+    const nameEl = document.getElementById('user-name');
+    if (avatar) avatar.textContent = user.display_name ? user.display_name[0].toUpperCase() : '?';
+    if (nameEl) nameEl.textContent = user.display_name || 'User';
+  } else {
+    document.getElementById('auth-hint').classList.remove('hidden');
+  }
+})();
+
+async function startSimulation() {
+  try {
+    const list = await api.get('/api/v1/simulator/scenarios');
+    scenarios = list;
+    if (!scenarios.length) {
+      document.getElementById('answer-hint').textContent = 'No scenarios available.';
+      return;
+    }
+    currentIdx = 0;
+    totalScore = 0;
+    correctCount = 0;
+    document.getElementById('sim-intro').classList.add('hidden');
+    document.getElementById('sim-active').classList.remove('hidden');
+    renderScenario();
+  } catch (err) {
+    if (window.showToast) window.showToast('Failed to load scenarios: ' + err.message, 'error');
+  }
+}
+
+async function loadScenarioDetail(id) {
+  return api.get('/api/v1/simulator/scenarios/' + id);
+}
+
+async function renderScenario() {
+  answered = false;
+  selectedOption = null;
+  const s = scenarios[currentIdx];
+  const detail = await loadScenarioDetail(s.id);
+  document.getElementById('sim-progress').textContent = 'Scenario ' + (currentIdx + 1) + ' of ' + scenarios.length;
+  document.getElementById('sim-score').textContent = 'Score: ' + totalScore;
+  document.getElementById('progress-bar').style.width = ((currentIdx / scenarios.length) * 100) + '%';
+  document.getElementById('sc-category').textContent = String(s.category || '').replace(/_/g, ' ').toUpperCase();
+  document.getElementById('sc-difficulty').textContent = s.difficulty;
+  document.getElementById('sc-title').textContent = detail.title;
+  document.getElementById('sc-desc').textContent = detail.description;
+  document.getElementById('sc-message').textContent = detail.message_content;
+
+  const optDiv = document.getElementById('sc-options');
+  optDiv.innerHTML = '';
+  detail.options.forEach(function (o, index) {
+    const btn = document.createElement('button');
+    btn.className = 'option-btn';
+    btn.type = 'button';
+    btn.setAttribute('aria-pressed', 'false');
+    btn.dataset.id = o.id;
+
+    const keyBadge = document.createElement('span');
+    keyBadge.className = 'option-key';
+    keyBadge.textContent = OPTION_LETTERS[index] || String(index + 1);
+
+    const textSpan = document.createElement('span');
+    textSpan.className = 'option-text';
+    textSpan.textContent = o.text;
+
+    btn.append(keyBadge, textSpan);
+
+    btn.addEventListener('click', function () {
+      if (answered) return;
+      document.querySelectorAll('.option-btn').forEach(function (b) {
+        b.classList.remove('selected');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.add('selected');
+      btn.setAttribute('aria-pressed', 'true');
+      selectedOption = o.id;
+      document.getElementById('submit-btn').disabled = false;
+      document.getElementById('answer-hint').textContent = '';
+    });
+    optDiv.appendChild(btn);
+  });
+
+  const submitBtn = document.getElementById('submit-btn');
+  submitBtn.disabled = false;
+  submitBtn.textContent = window.i18n ? window.i18n.t('btn.submitAnswer') : 'Submit Answer';
+  document.getElementById('answer-hint').textContent = '';
+  document.getElementById('feedback').classList.add('hidden');
+}
+
+async function submitAnswer() {
+  if (answered) return;
+  if (!selectedOption) {
+    document.getElementById('answer-hint').textContent = 'Please select an answer card before submitting.';
+    const firstOpt = document.querySelector('.option-btn');
+    if (firstOpt) firstOpt.focus();
+    return;
+  }
+  if (!auth.isLoggedIn()) {
+    document.getElementById('answer-hint').innerHTML = 'Please <a href="./login.html" style="text-decoration:underline;font-weight:700">sign in</a> to evaluate and save scenario attempts.';
+    return;
+  }
+
+  answered = true;
+  const btn = document.getElementById('submit-btn');
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spinner"></span> Evaluating…';
+
+  try {
+    const result = await api.post('/api/v1/simulator/attempt', {
+      scenario_id: scenarios[currentIdx].id,
+      selected_option_id: selectedOption,
+    });
+
+    if (result.is_correct) {
+      totalScore += result.score_earned;
+      correctCount++;
+    }
+
+    document.querySelectorAll('.option-btn').forEach(function (b) {
+      b.disabled = true;
+      if (b.dataset.id === result.correct_option.id) {
+        b.classList.add('correct');
+        const state = document.createElement('span');
+        state.className = 'answer-state';
+        state.textContent = 'Correct Answer';
+        b.appendChild(state);
+      } else if (b.dataset.id === selectedOption && !result.is_correct) {
+        b.classList.add('wrong');
+        const state = document.createElement('span');
+        state.className = 'answer-state';
+        state.textContent = 'Your Choice';
+        b.appendChild(state);
+      }
+    });
+
+    const fb = document.getElementById('feedback');
+    const fbBadge = document.getElementById('fb-badge');
+    const fbLabel = document.getElementById('fb-label');
+    const fbCard = document.getElementById('feedback-card');
+
+    if (result.is_correct) {
+      fbBadge.className = 'badge badge-success';
+      fbBadge.textContent = 'VERIFIED SAFE';
+      fbLabel.textContent = window.i18n ? window.i18n.t('sim.correct') : 'Correct Decision';
+      fbLabel.style.color = 'var(--success)';
+      fbCard.className = 'panel risk-card-low';
+    } else {
+      fbBadge.className = 'badge badge-danger';
+      fbBadge.textContent = 'RISK ALERT';
+      fbLabel.textContent = window.i18n ? window.i18n.t('sim.incorrect') : 'Needs Review';
+      fbLabel.style.color = 'var(--danger)';
+      fbCard.className = 'panel risk-card-high';
+    }
+
+    document.getElementById('fb-explanation').textContent = result.explanation;
+    const wl = document.getElementById('fb-warnings');
+    wl.innerHTML = '';
+    (result.warning_signs || []).forEach(function (w) {
+      const li = document.createElement('li');
+      li.style.cssText = 'font-size:14px;display:flex;align-items:flex-start;gap:8px;color:var(--text-primary)';
+      li.innerHTML = '<span style="color:var(--orange);font-weight:700">•</span><span>' + w + '</span>';
+      wl.appendChild(li);
+    });
+    document.getElementById('fb-action').textContent = result.recommended_action;
+    document.getElementById('next-btn').textContent =
+      currentIdx < scenarios.length - 1
+        ? (window.i18n ? window.i18n.t('btn.nextScenario') : 'Next Scenario →')
+        : 'View Final Results';
+    document.getElementById('progress-bar').style.width = (((currentIdx + 1) / scenarios.length) * 100) + '%';
+    document.getElementById('sim-score').textContent = 'Score: ' + totalScore;
+
+    fb.classList.remove('hidden');
+    fb.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  } catch (err) {
+    answered = false;
+    btn.disabled = false;
+    if (window.showToast) window.showToast('Error submitting answer: ' + err.message, 'error');
+  } finally {
+    btn.textContent = window.i18n ? window.i18n.t('btn.submitAnswer') : 'Submit Answer';
+  }
+}
+
+function nextScenario() {
+  currentIdx++;
+  if (currentIdx >= scenarios.length) {
+    showCompletion();
+  } else {
+    renderScenario();
+    document.getElementById('sim-active').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+}
+
+function showCompletion() {
+  document.getElementById('sim-active').classList.add('hidden');
+  document.getElementById('sim-done').classList.remove('hidden');
+  const pct = scenarios.length ? Math.round((correctCount / scenarios.length) * 100) : 0;
+  document.getElementById('final-score-circle').textContent = pct + '%';
+  document.getElementById('final-score-text').textContent = (window.i18n ? window.i18n.t('sim.finalScore') : 'Final Score') + ': ' + totalScore + ' points';
+  document.getElementById('final-correct-text').textContent = correctCount + ' of ' + scenarios.length + ' scenarios answered correctly';
+}
+</script>
+</body>
+</html>

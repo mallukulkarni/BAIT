@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BAIT — Cyber Safety &amp; Digital Fraud Awareness Platform</title>
+  <meta name="description" content="Recognize online scams, investigate suspicious messages, and build safer digital habits with BAIT.">
+  <link rel="stylesheet" href="./css/design-system.css?v=4">
+  <link rel="stylesheet" href="./css/animations.css?v=4">
+  <script src="./js/theme.js"></script>
+</head>
+<body>
+<nav class="navbar" id="navbar" aria-label="Main navigation">
+  <div class="navbar-inner">
+    <a href="./index.html" class="navbar-brand">
+      <div class="brand-logo">B</div>
+      <div class="brand-name"><span>B</span>AIT</div>
+    </a>
+    <div class="navbar-nav">
+      <a href="./index.html" class="nav-link active" data-i18n="nav.home">Home</a>
+      <a href="./pages/learn.html" class="nav-link" data-i18n="nav.learn">Learn Cyber Safety</a>
+      <a href="./pages/simulator.html" class="nav-link" data-i18n="nav.simulator">Scam Simulator</a>
+      <a href="./pages/analyzer.html" class="nav-link" data-i18n="nav.analyzer">Scam Analyzer</a>
+      <a href="./pages/about.html" class="nav-link" data-i18n="nav.about">About</a>
+    </div>
+    <div class="navbar-actions">
+      <select class="lang-select" data-lang-select aria-label="Language">
+        <option value="en">EN</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिंदी</option>
+      </select>
+      <button class="icon-btn theme-toggle-btn" type="button" aria-label="Toggle theme"></button>
+      <a href="./pages/login.html" class="btn btn-secondary nav-hide-auth" data-i18n="nav.login">Login</a>
+      <a href="./pages/register.html" class="btn btn-primary nav-hide-auth" data-i18n="nav.getStarted">Get Started</a>
+      <a href="./pages/dashboard.html" class="btn btn-secondary nav-show-auth hidden" data-i18n="nav.dashboard">Dashboard</a>
+      <button class="btn btn-outline nav-show-auth hidden logout-btn" type="button" data-logout data-i18n="nav.logout">Logout</button>
+      <button class="icon-btn hamburger" type="button" data-hamburger aria-label="Open menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu" data-mobile-menu>
+  <div class="mobile-menu-overlay" data-nav-overlay></div>
+  <div class="mobile-menu-panel">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--border)">
+      <div class="brand-name"><span>B</span>AIT</div>
+      <button class="icon-btn" type="button" data-menu-close aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+    </div>
+    <a href="./index.html" class="mobile-nav-link" data-i18n="nav.home">Home</a>
+    <a href="./pages/learn.html" class="mobile-nav-link" data-i18n="nav.learn">Learn Cyber Safety</a>
+    <a href="./pages/simulator.html" class="mobile-nav-link" data-i18n="nav.simulator">Scam Simulator</a>
+    <a href="./pages/analyzer.html" class="mobile-nav-link" data-i18n="nav.analyzer">Scam Analyzer</a>
+    <a href="./pages/about.html" class="mobile-nav-link" data-i18n="nav.about">About</a>
+    <hr style="border:none;border-top:1px solid var(--border);margin:12px 0">
+    <a href="./pages/login.html" class="mobile-nav-link nav-hide-auth" data-i18n="nav.login">Login</a>
+    <a href="./pages/register.html" class="mobile-nav-link nav-hide-auth" data-i18n="nav.getStarted">Get Started</a>
+    <a href="./pages/dashboard.html" class="mobile-nav-link nav-show-auth hidden" data-i18n="nav.dashboard">Dashboard</a>
+    <button class="mobile-nav-link nav-show-auth hidden logout-btn" type="button" data-logout data-i18n="nav.logout">Logout</button>
+  </div>
+</div>
+
+<main>
+  <!-- Cinematic Hero Section with Real Video Background & Dark Overlay -->
+  <section class="hero-shell" aria-labelledby="hero-title">
+    <video class="hero-video" data-hero-video muted autoplay loop playsinline aria-hidden="true"></video>
+    <div class="hero-veil" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero">
+        <div class="hero-content">
+          <p class="hero-kicker" data-i18n="hero.eyebrow">Practical digital safety, for everyone</p>
+          <h1 id="hero-title">
+            <span data-i18n="hero.title">Think Before You Trust.</span>
+          </h1>
+          <p data-i18n="hero.desc">Learn to recognise suspicious messages, understand common digital scams, and make safer choices online.</p>
+          <div class="hero-actions">
+            <a href="./pages/learn.html" class="btn btn-primary btn-lg" data-i18n="hero.startLearning">Start Learning</a>
+            <a href="./pages/simulator.html" class="btn btn-outline btn-lg" data-i18n="hero.simulatorBtn">Try Scam Simulator</a>
+          </div>
+          <p class="hero-note" data-i18n="hero.note">Short lessons. Clear explanations. Practice at your own pace.</p>
+        </div>
+
+        <aside class="hero-check" aria-labelledby="hero-check-title">
+          <p class="hero-check-label" id="hero-check-title" data-i18n="hero.checkLabel">Before you respond</p>
+          <ol>
+            <li>
+              <span>01</span>
+              <div>
+                <strong data-i18n="hero.pause">Pause</strong>
+                <small data-i18n="hero.pauseHint">Urgent messages can wait.</small>
+              </div>
+            </li>
+            <li>
+              <span>02</span>
+              <div>
+                <strong data-i18n="hero.check">Check</strong>
+                <small data-i18n="hero.checkHint">Use a trusted, official channel.</small>
+              </div>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <strong data-i18n="hero.choose">Choose</strong>
+                <small data-i18n="hero.chooseHint">Never share passwords or codes.</small>
+              </div>
+            </li>
+          </ol>
+          <a href="./pages/analyzer.html" class="hero-check-link" data-i18n="hero.checkMessage">Check a suspicious message →</a>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Entry Bar -->
+  <section class="home-quick-links-band" aria-label="Quick ways to get started">
+    <div class="container">
+      <div class="home-quick-links">
+        <a class="home-quick-link" href="./pages/analyzer.html">
+          <span class="home-quick-icon home-quick-icon-orange" aria-hidden="true">01</span>
+          <span>
+            <strong>Analyze a message or link</strong>
+            <small>Review risk signals before clicking</small>
+          </span>
+          <span class="home-quick-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="home-quick-link" href="./pages/simulator.html">
+          <span class="home-quick-icon" aria-hidden="true">02</span>
+          <span>
+            <strong>Practice in the simulator</strong>
+            <small>Test 10 realistic scam scenarios</small>
+          </span>
+          <span class="home-quick-arrow" aria-hidden="true">→</span>
+        </a>
+        <a class="home-quick-link" href="./pages/learn.html">
+          <span class="home-quick-icon home-quick-icon-green" aria-hidden="true">03</span>
+          <span>
+            <strong>Build daily habits</strong>
+            <small>12 guided cyber safety lessons</small>
+          </span>
+          <span class="home-quick-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practical Safety Toolkit -->
+  <section class="features">
+    <div class="container">
+      <div class="section-header center">
+        <p class="section-label">A Practical Safety Toolkit</p>
+        <h2 class="section-title">Structured tools for everyday digital safety.</h2>
+        <p class="section-desc">Clear boundaries, realistic practice, and explainable risk checks built for students, seniors, and professionals.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card card-interactive feature-card">
+          <div class="icon-wrap">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="12" r="3"/></svg>
+          </div>
+          <h3>Scam Analyzer</h3>
+          <p>Inspect suspicious SMS messages, URLs, or screenshots with transparent rule-based indicators and recommended next steps.</p>
+          <a href="./pages/analyzer.html" class="card-link">Open Scam Analyzer →</a>
+        </article>
+        <article class="card card-interactive feature-card">
+          <div class="icon-wrap">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <h3>Scam Simulator</h3>
+          <p>Respond to realistic banking, UPI, and job-offer scenarios in a safe environment and see immediate explanations.</p>
+          <a href="./pages/simulator.html" class="card-link">Launch Simulator →</a>
+        </article>
+        <article class="card card-interactive feature-card">
+          <div class="icon-wrap">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <h3>Cybersecurity Lessons</h3>
+          <p>Follow concise lessons covering phishing, UPI safety, password hygiene, and privacy, complete with quick verification quizzes.</p>
+          <a href="./pages/learn.html" class="card-link">Browse Lessons →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Practice Callout Band -->
+  <section class="simulator-callout">
+    <div class="container simulator-callout-inner">
+      <div>
+        <p class="section-label">Safe Practice Environment</p>
+        <h2>Learn how to spot pressure tactics before they work.</h2>
+        <p>Explore fictional fraud messages, evaluate your response choices, and review clear guidance on safer verification habits.</p>
+        <a href="./pages/simulator.html" class="btn btn-primary btn-lg">Practice with the Simulator</a>
+      </div>
+      <div class="practice-note">
+        <span>FICTIONAL EXAMPLE</span>
+        <strong>“Your bank account will be suspended today. Complete KYC now.”</strong>
+        <p>Would you tap the link under time pressure — or pause and verify inside your bank's official app?</p>
+        <small>All simulation examples are fictional. No real account data is required.</small>
+      </div>
+    </div>
+  </section>
+
+  <!-- Common Scam Categories -->
+  <section class="categories">
+    <div class="container">
+      <div class="section-header center">
+        <p class="section-label">Threat Awareness</p>
+        <h2 class="section-title">Common Scam Categories</h2>
+        <p class="section-desc">Understand the recurring patterns behind digital fraud and financial manipulation.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card cat-card">
+          <div class="cat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+          <div><h4>Phishing Messages</h4><p>Fake SMS and emails impersonating trusted banks, couriers, or telecom providers.</p></div>
+        </div>
+        <div class="card cat-card">
+          <div class="cat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></div>
+          <div><h4>Fake KYC &amp; Banking</h4><p>Urgent threats claiming account suspension unless details or OTPs are verified.</p></div>
+        </div>
+        <div class="card cat-card">
+          <div class="cat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
+          <div><h4>UPI &amp; Payment Fraud</h4><p>Deceptive collect requests, fake QR refunds, and PIN-entry deception.</p></div>
+        </div>
+        <div class="card cat-card">
+          <div class="cat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+          <div><h4>Employment Scams</h4><p>Fraudulent part-time or remote offers demanding upfront registration deposits.</p></div>
+        </div>
+        <div class="card cat-card">
+          <div class="cat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+          <div><h4>Lookalike URLs</h4><p>Shortened links and misspelled domains crafted to imitate official portals.</p></div>
+        </div>
+        <div class="card cat-card">
+          <div class="cat-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></div>
+          <div><h4>Social Engineering</h4><p>Psychological manipulation using authority, fear, or false urgency.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Learning Resources (API-backed with clean fallback) -->
+  <section class="featured-lessons" id="featured-lessons" aria-labelledby="featured-lessons-title">
+    <div class="container">
+      <div class="featured-lessons-heading">
+        <div>
+          <p class="section-label">Learning Resources</p>
+          <h2 id="featured-lessons-title">Start with a structured lesson.</h2>
+          <p>Explore practical guides available inside the BAIT Learning Center.</p>
+        </div>
+        <a href="./pages/learn.html" class="btn btn-secondary">Browse All Lessons →</a>
+      </div>
+      <div class="lesson-feature-list" id="lesson-feature-list">
+        <article class="lesson-feature">
+          <span class="lesson-feature-number">01</span>
+          <div>
+            <p class="lesson-feature-category">Phishing</p>
+            <h3>Recognizing Urgent Bank &amp; KYC Phishing</h3>
+            <p class="lesson-feature-detail">5 min · Beginner</p>
+          </div>
+          <a class="lesson-feature-link" href="./pages/learn.html">Read lesson →</a>
+        </article>
+        <article class="lesson-feature">
+          <span class="lesson-feature-number">02</span>
+          <div>
+            <p class="lesson-feature-category">Payment Safety</p>
+            <h3>UPI Collect Requests &amp; QR Code Safety</h3>
+            <p class="lesson-feature-detail">6 min · Beginner</p>
+          </div>
+          <a class="lesson-feature-link" href="./pages/learn.html">Read lesson →</a>
+        </article>
+        <article class="lesson-feature">
+          <span class="lesson-feature-number">03</span>
+          <div>
+            <p class="lesson-feature-category">URL Awareness</p>
+            <h3>Inspecting Links &amp; Lookalike Domains</h3>
+            <p class="lesson-feature-detail">5 min · Intermediate</p>
+          </div>
+          <a class="lesson-feature-link" href="./pages/learn.html">Read lesson →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="steps">
+    <div class="container">
+      <div class="section-header center">
+        <p class="section-label">How BAIT Works</p>
+        <h2 class="section-title">Build Safer Habits in 5 Steps</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-item"><div class="step-num">1</div><h4>Simulate</h4><p>Practice realistic scam scenarios safely</p></div>
+        <div class="step-item"><div class="step-num">2</div><h4>Assess</h4><p>Measure strengths across 5 skill areas</p></div>
+        <div class="step-item"><div class="step-num">3</div><h4>Learn</h4><p>Study targeted cyber safety lessons</p></div>
+        <div class="step-item"><div class="step-num">4</div><h4>Analyze</h4><p>Check suspicious texts and links</p></div>
+        <div class="step-item"><div class="step-num">5</div><h4>Apply</h4><p>Pause, verify, and stay protected daily</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <p class="cta-kicker">Before you Act, Investigate &amp; Think</p>
+      <h2>Ready to sharpen your scam-detection skills?</h2>
+      <p>Create a free account to track simulation scores, unlock personalized recommendations, and monitor learning progress.</p>
+      <div class="cta-actions">
+        <a href="./pages/register.html" class="btn btn-primary btn-lg" data-i18n="nav.getStarted">Get Started</a>
+        <a href="./pages/analyzer.html" class="btn btn-secondary btn-lg">Try Scam Analyzer</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="display:flex;align-items:center;gap:10px">
+          <div class="brand-logo">B</div>
+          <div class="brand-name"><span>B</span>AIT</div>
+        </div>
+        <p>Before you Act, Investigate &amp; Think. An educational cybersecurity awareness and digital fraud prevention platform.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <a href="./index.html">Home</a>
+        <a href="./pages/dashboard.html">Dashboard</a>
+        <a href="./pages/analyzer.html">Scam Analyzer</a>
+        <a href="./pages/simulator.html">Scam Simulator</a>
+        <a href="./pages/learn.html">Lessons</a>
+      </div>
+      <div class="footer-col">
+        <h4>Resources</h4>
+        <a href="./pages/about.html">About BAIT</a>
+        <a href="https://cybercrime.gov.in" target="_blank" rel="noopener">National Cybercrime Portal</a>
+        <a href="https://www.cert-in.org.in" target="_blank" rel="noopener">CERT-In Advisory</a>
+      </div>
+      <div class="footer-col">
+        <h4>Support &amp; Notice</h4>
+        <a href="./pages/about.html">Educational Disclaimer</a>
+        <a href="./pages/about.html#resources">Report Fraud (1930)</a>
+        <a href="./pages/login.html">Sign In</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 BAIT — Cybersecurity Awareness &amp; Educational Platform.</p>
+      <p>India Cybercrime Helpline: <strong style="color:#FFFFFF">1930</strong></p>
+    </div>
+  </div>
+</footer>
+
+<script src="./js/i18n.js?v=4"></script>
+<script src="./js/auth.js"></script>
+<script src="./js/api.js"></script>
+<script src="./js/nav.js"></script>
+<script src="./js/hero-video.js" defer></script>
+<script>
+  (function () {
+    var list = document.getElementById('lesson-feature-list');
+    if (!list || !window.api) return;
+    window.api.get('/api/v1/learn/lessons').then(function (lessons) {
+      if (!Array.isArray(lessons) || !lessons.length) return;
+      list.innerHTML = '';
+      lessons.slice(0, 3).forEach(function (lesson, index) {
+        var item = document.createElement('article');
+        item.className = 'lesson-feature';
+        var number = document.createElement('span');
+        number.className = 'lesson-feature-number';
+        number.textContent = String(index + 1).padStart(2, '0');
+        var body = document.createElement('div');
+        var category = document.createElement('p');
+        category.className = 'lesson-feature-category';
+        category.textContent = String(lesson.category || '').replace(/_/g, ' ');
+        var title = document.createElement('h3');
+        title.textContent = lesson.title;
+        var detail = document.createElement('p');
+        detail.className = 'lesson-feature-detail';
+        detail.textContent = (lesson.estimated_minutes || 0) + ' min · ' + (lesson.difficulty || 'All levels');
+        body.append(category, title, detail);
+        var link = document.createElement('a');
+        link.className = 'lesson-feature-link';
+        link.href = './pages/learn.html?lesson=' + encodeURIComponent(lesson.id);
+        link.setAttribute('aria-label', 'Open lesson: ' + lesson.title);
+        link.textContent = 'Read lesson →';
+        item.append(number, body, link);
+        list.appendChild(item);
+      });
+    }).catch(function () {
+      // Static prototype lesson list remains visible when API is offline
+    });
+  })();
+</script>
+</body>
+</html>

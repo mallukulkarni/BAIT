@@ -1,0 +1,51 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Start BAIT backend on port 8000",
+			"type": "shell",
+			"command": "cmd /c \"cd /d backend && C:/Users/mallu/AppData/Local/Microsoft/WindowsApps/python3.13.exe -m uvicorn main:app --host 0.0.0.0 --port 8000\"",
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Start BAIT backend (8000)",
+			"type": "shell",
+			"command": "Set-Location backend; & 'C:/Users/mallu/AppData/Local/Microsoft/WindowsApps/python3.13.exe' -m uvicorn main:app --host 0.0.0.0 --port 8000",
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run BAIT API",
+			"type": "shell",
+			"command": "& 'C:\\Users\\mallu\\AppData\\Local\\Microsoft\\WindowsApps\\python3.13.exe' -m uvicorn app.main:app --app-dir 'C:\\Users\\mallu\\Downloads\\BAIT\\backend' --host 127.0.0.1 --port 8000",
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Run BAIT application",
+			"type": "shell",
+			"command": "cmd.exe",
+			"args": [
+				"/c",
+				"run.bat"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		},
+		{
+			"label": "Serve BAIT frontend",
+			"type": "shell",
+			"command": "python",
+			"args": [
+				"-m",
+				"http.server",
+				"5500",
+				"--directory",
+				"frontend"
+			],
+			"isBackground": true,
+			"problemMatcher": []
+		}
+	]
+}

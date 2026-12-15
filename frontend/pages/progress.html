@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learning Progress — BAIT</title>
+  <link rel="stylesheet" href="../css/design-system.css?v=4">
+  <script src="../js/theme.js"></script>
+</head>
+<body>
+<header class="navbar">
+  <div class="navbar-inner">
+    <a href="../index.html" class="navbar-brand">
+      <div class="brand-logo">B</div>
+      <div class="brand-name"><span>B</span>AIT</div>
+    </a>
+    <div class="navbar-actions">
+      <select class="lang-select" data-lang-select aria-label="Language">
+        <option value="en">EN</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिंदी</option>
+      </select>
+      <button class="icon-btn theme-toggle-btn" type="button" aria-label="Toggle theme"></button>
+      <button class="icon-btn hamburger" type="button" data-sidebar-toggle aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="dashboard-layout">
+  <aside class="sidebar" aria-label="Workspace navigation">
+    <a href="../index.html" class="sidebar-brand">
+      <span class="sidebar-brand-mark">B</span>
+      <span>BAIT Security</span>
+    </a>
+    <span class="sidebar-section-label">Workspace</span>
+    <a href="./dashboard.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      <span data-i18n="dash.overview">Overview</span>
+    </a>
+    <a href="./analyzer.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <span data-i18n="nav.analyzer">Scam Analyzer</span>
+    </a>
+    <a href="./simulator.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+      <span data-i18n="nav.simulator">Scam Simulator</span>
+    </a>
+    <a href="./skills.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+      <span data-i18n="skills.title">My Skills</span>
+    </a>
+    <a href="./learn.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span data-i18n="nav.learn">Learn</span>
+    </a>
+    <a href="./progress.html" class="sidebar-item active">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      <span data-i18n="progress.title">My Progress</span>
+    </a>
+    <a href="./settings.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9c.26.6.77 1.05 1.39 1.18l.12.02H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      <span data-i18n="settings.title">Settings</span>
+    </a>
+    <div class="sidebar-spacer"></div>
+    <div class="sidebar-footer">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar" id="user-avatar">?</div>
+        <span class="sidebar-username" id="user-name">User</span>
+      </div>
+      <a href="#" class="sidebar-item" data-logout>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        <span data-i18n="nav.logout">Logout</span>
+      </a>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="dashboard-shell">
+      <header class="page-header">
+        <div>
+          <h1 data-i18n="progress.title">Learning Progress</h1>
+          <p>Review your completed scam simulations, lesson quiz scores, and overall completion.</p>
+        </div>
+        <a href="./simulator.html" class="btn btn-primary">Practice Scenarios</a>
+      </header>
+
+      <div id="loading" style="text-align:center;padding:60px">
+        <span class="spinner spinner-lg"></span>
+      </div>
+
+      <div id="content" class="hidden" style="display:flex;flex-direction:column;gap:24px">
+        <!-- 4 Equal Stat Cards -->
+        <div id="stats-row">
+          <div class="stat-card">
+            <span class="stat-card-label">Simulations Attempted</span>
+            <span class="stat-card-value" id="s-sim">0/0</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card-label">Correct Decisions</span>
+            <span class="stat-card-value" id="s-correct">0/0</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card-label">Lessons Completed</span>
+            <span class="stat-card-value" id="s-lessons">0/0</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card-label">Overall Completion</span>
+            <span class="stat-card-value" id="s-pct">0%</span>
+          </div>
+        </div>
+
+        <!-- Overall Progress Bar Panel -->
+        <section class="panel">
+          <div class="progress-label">
+            <span>Curriculum Completion</span>
+            <span id="bar-pct">0%</span>
+          </div>
+          <div class="progress-bar">
+            <div class="progress-bar-fill" id="bar-fill" style="width:0%"></div>
+          </div>
+        </section>
+
+        <!-- History Panel -->
+        <section class="panel">
+          <div class="tabs">
+            <button class="tab-btn active" type="button" data-tab="sim-tab" data-i18n="progress.simHistory">Simulation History</button>
+            <button class="tab-btn" type="button" data-tab="lesson-tab" data-i18n="progress.lessonHistory">Lesson History</button>
+          </div>
+
+          <div id="sim-tab" class="tab-panel active">
+            <div id="sim-empty" class="empty-state hidden">
+              <h3>No Simulations Yet</h3>
+              <p class="mb-16">Complete interactive scam scenarios to build your activity log.</p>
+              <a href="./simulator.html" class="btn btn-primary">Start Simulation</a>
+            </div>
+            <div class="table-wrap hidden" id="sim-table-wrap">
+              <table id="sim-table">
+                <thead>
+                  <tr>
+                    <th>Scenario</th>
+                    <th>Category</th>
+                    <th>Your Action</th>
+                    <th>Result</th>
+                    <th>Date</th>
+                  </tr>
+                </thead>
+                <tbody id="sim-body"></tbody>
+              </table>
+            </div>
+          </div>
+
+          <div id="lesson-tab" class="tab-panel">
+            <div id="lesson-empty" class="empty-state hidden">
+              <h3>No Lessons Completed</h3>
+              <p class="mb-16">Read a safety guide and submit its quiz to record progress here.</p>
+              <a href="./learn.html" class="btn btn-primary">Browse Lessons</a>
+            </div>
+            <div class="table-wrap hidden" id="lesson-table-wrap">
+              <table id="lesson-table">
+                <thead>
+                  <tr>
+                    <th>Lesson</th>
+                    <th>Category</th>
+                    <th>Quiz Score</th>
+                    <th>Date</th>
+                  </tr>
+                </thead>
+                <tbody id="lesson-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div id="error-state" class="empty-state hidden">
+        <h3>Unable to load progress</h3>
+        <p id="error-msg" class="mb-16"></p>
+        <button class="btn btn-primary" type="button" onclick="location.reload()">Retry</button>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="../js/i18n.js?v=4"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/nav.js"></script>
+<script>
+(function () {
+  if (!auth.requireAuth()) return;
+  const user = auth.getUser();
+  if (user) {
+    document.getElementById('user-avatar').textContent = user.display_name ? user.display_name[0].toUpperCase() : '?';
+    document.getElementById('user-name').textContent = user.display_name || 'User';
+  }
+
+  document.querySelectorAll('.tab-btn[data-tab]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.querySelectorAll('.tab-btn[data-tab]').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(btn.dataset.tab).classList.add('active');
+    });
+  });
+
+  function fmtDate(d) {
+    if (!d) return '—';
+    return new Date(d).toLocaleDateString('en-IN', { month: 'short', day: 'numeric', year: 'numeric' });
+  }
+
+  function catBadge(cat) {
+    const label = (cat || 'General').replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase());
+    return '<span class="badge badge-neutral">' + label + '</span>';
+  }
+
+  api.get('/api/v1/users/me/progress').then(function (data) {
+    document.getElementById('loading').classList.add('hidden');
+    document.getElementById('content').classList.remove('hidden');
+
+    const simDone = data.simulations_completed || 0;
+    const simTotal = data.total_scenarios || 10;
+    const correct = data.correct_decisions || 0;
+    const lessDone = data.lessons_completed || 0;
+    const lessTotal = data.total_lessons || 12;
+    const total = simTotal + lessTotal;
+    const done = simDone + lessDone;
+    const pct = total > 0 ? Math.min(100, Math.round((done / total) * 100)) : 0;
+
+    document.getElementById('s-sim').textContent = simDone + '/' + simTotal;
+    document.getElementById('s-correct').textContent = correct + '/' + simDone;
+    document.getElementById('s-lessons').textContent = lessDone + '/' + lessTotal;
+    document.getElementById('s-pct').textContent = pct + '%';
+    document.getElementById('bar-pct').textContent = pct + '%';
+    setTimeout(function () { document.getElementById('bar-fill').style.width = pct + '%'; }, 100);
+
+    const simHist = data.simulation_history || [];
+    if (simHist.length === 0) {
+      document.getElementById('sim-empty').classList.remove('hidden');
+    } else {
+      document.getElementById('sim-table-wrap').classList.remove('hidden');
+      const sb = document.getElementById('sim-body');
+      simHist.forEach(function (s) {
+        const tr = document.createElement('tr');
+        tr.innerHTML =
+          '<td><strong>' + (s.scenario_title || 'Scenario') + '</strong></td>' +
+          '<td>' + catBadge(s.category) + '</td>' +
+          '<td>' + (s.chosen_action || '—') + '</td>' +
+          '<td>' + (s.is_correct ? '<span class="badge badge-success">Correct</span>' : '<span class="badge badge-danger">Incorrect</span>') + '</td>' +
+          '<td class="text-secondary">' + fmtDate(s.completed_at || s.attempted_at) + '</td>';
+        sb.appendChild(tr);
+      });
+    }
+
+    const lessHist = data.lesson_history || [];
+    if (lessHist.length === 0) {
+      document.getElementById('lesson-empty').classList.remove('hidden');
+    } else {
+      document.getElementById('lesson-table-wrap').classList.remove('hidden');
+      const lb = document.getElementById('lesson-body');
+      lessHist.forEach(function (l) {
+        const tr = document.createElement('tr');
+        const score = l.quiz_score != null ? l.quiz_score + '%' : '—';
+        const scoreBadge = l.quiz_score >= 70 ? 'badge-success' : l.quiz_score >= 40 ? 'badge-warning' : 'badge-danger';
+        tr.innerHTML =
+          '<td><strong>' + (l.lesson_title || 'Lesson') + '</strong></td>' +
+          '<td>' + catBadge(l.category) + '</td>' +
+          '<td><span class="badge ' + scoreBadge + '">' + score + '</span></td>' +
+          '<td class="text-secondary">' + fmtDate(l.completed_at) + '</td>';
+        lb.appendChild(tr);
+      });
+    }
+  }).catch(function (err) {
+    document.getElementById('loading').classList.add('hidden');
+    document.getElementById('error-state').classList.remove('hidden');
+    document.getElementById('error-msg').textContent = err.message || 'Something went wrong.';
+  });
+})();
+</script>
+</body>
+</html>

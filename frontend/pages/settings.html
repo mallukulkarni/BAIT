@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile &amp; Settings — BAIT</title>
+  <link rel="stylesheet" href="../css/design-system.css?v=4">
+  <script src="../js/theme.js"></script>
+</head>
+<body>
+<header class="navbar">
+  <div class="navbar-inner">
+    <a href="../index.html" class="navbar-brand">
+      <div class="brand-logo">B</div>
+      <div class="brand-name"><span>B</span>AIT</div>
+    </a>
+    <div class="navbar-actions">
+      <select class="lang-select" data-lang-select aria-label="Language">
+        <option value="en">EN</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिंदी</option>
+      </select>
+      <button class="icon-btn theme-toggle-btn" type="button" aria-label="Toggle theme"></button>
+      <button class="icon-btn hamburger" type="button" data-sidebar-toggle aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="dashboard-layout">
+  <aside class="sidebar" aria-label="Workspace navigation">
+    <a href="../index.html" class="sidebar-brand">
+      <span class="sidebar-brand-mark">B</span>
+      <span>BAIT Security</span>
+    </a>
+    <span class="sidebar-section-label">Workspace</span>
+    <a href="./dashboard.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      <span data-i18n="dash.overview">Overview</span>
+    </a>
+    <a href="./analyzer.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <span data-i18n="nav.analyzer">Scam Analyzer</span>
+    </a>
+    <a href="./simulator.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+      <span data-i18n="nav.simulator">Scam Simulator</span>
+    </a>
+    <a href="./skills.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+      <span data-i18n="skills.title">My Skills</span>
+    </a>
+    <a href="./learn.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span data-i18n="nav.learn">Learn</span>
+    </a>
+    <a href="./progress.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      <span data-i18n="progress.title">My Progress</span>
+    </a>
+    <a href="./settings.html" class="sidebar-item active">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9c.26.6.77 1.05 1.39 1.18l.12.02H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      <span data-i18n="settings.title">Settings</span>
+    </a>
+    <div class="sidebar-spacer"></div>
+    <div class="sidebar-footer">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar" id="user-avatar">?</div>
+        <span class="sidebar-username" id="user-name">User</span>
+      </div>
+      <a href="#" class="sidebar-item" data-logout>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        <span data-i18n="nav.logout">Logout</span>
+      </a>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="dashboard-shell">
+      <header class="page-header">
+        <div>
+          <h1 data-i18n="settings.title">Profile &amp; Settings</h1>
+          <p data-i18n="settings.description">Manage your profile details, interface preferences, and stored history.</p>
+        </div>
+        <span class="badge badge-neutral" id="pf-member">Member</span>
+      </header>
+
+      <div id="loading" style="text-align:center;padding:60px">
+        <span class="spinner spinner-lg"></span>
+      </div>
+
+      <div id="content" class="hidden" style="display:flex;flex-direction:column;gap:24px;max-width:840px">
+        <!-- Profile Panel -->
+        <section class="panel" aria-labelledby="profile-heading">
+          <div class="panel-header">
+            <div>
+              <h2 id="profile-heading" data-i18n="settings.profile">Profile Information</h2>
+              <p class="panel-subtitle">Update the display name shown across your workspace.</p>
+            </div>
+          </div>
+          <div class="grid-2">
+            <div class="form-group">
+              <label class="form-label" for="pf-email" data-i18n="settings.email">Email Address</label>
+              <input type="email" id="pf-email" class="form-input" disabled>
+              <span class="form-hint">Account email cannot be modified.</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pf-name" data-i18n="settings.displayName">Display Name</label>
+              <input type="text" id="pf-name" class="form-input" placeholder="Your full name">
+            </div>
+          </div>
+          <div style="display:flex;justify-content:flex-end;padding-top:16px;border-top:1px solid var(--border)">
+            <button class="btn btn-primary" type="button" id="save-profile-btn" data-i18n="settings.saveProfile">Save Profile</button>
+          </div>
+        </section>
+
+        <!-- Preferences Panel -->
+        <section class="panel" aria-labelledby="pref-heading">
+          <div class="panel-header">
+            <div>
+              <h2 id="pref-heading" data-i18n="settings.preferences">Language &amp; Display Preferences</h2>
+              <p class="panel-subtitle">Customize your interface language, color theme, and learning difficulty.</p>
+            </div>
+          </div>
+          <div class="grid-3">
+            <div class="form-group">
+              <label class="form-label" for="pref-lang" data-i18n="settings.language">Language</label>
+              <select id="pref-lang" class="form-input">
+                <option value="en">English</option>
+                <option value="kn">ಕನ್ನಡ (Kannada)</option>
+                <option value="hi">हिंदी (Hindi)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pref-theme" data-i18n="settings.theme">Theme</label>
+              <select id="pref-theme" class="form-input">
+                <option value="light">Light Mode</option>
+                <option value="dark">Dark Mode</option>
+                <option value="system">System Default</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="pref-literacy" data-i18n="settings.learningLevel">Literacy Level</label>
+              <select id="pref-literacy" class="form-input">
+                <option value="beginner">Beginner</option>
+                <option value="intermediate">Intermediate</option>
+                <option value="advanced">Advanced</option>
+              </select>
+            </div>
+          </div>
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--border)">
+            <span class="form-hint">Changes apply immediately across all BAIT pages.</span>
+            <button class="btn btn-primary" type="button" id="save-pref-btn" data-i18n="settings.savePreferences">Save Preferences</button>
+          </div>
+        </section>
+
+        <!-- Data Management Panel -->
+        <section class="panel" aria-labelledby="data-heading">
+          <div class="panel-header">
+            <div>
+              <h2 id="data-heading">Data Management</h2>
+              <p class="panel-subtitle">Clear saved Scam Analyzer metadata without affecting lesson or simulation scores.</p>
+            </div>
+          </div>
+          <div class="alert alert-warning" style="margin-bottom:16px">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            <span>Clearing analysis history is permanent. Your simulation scores and completed lessons will remain intact.</span>
+          </div>
+          <button class="btn btn-danger" type="button" id="clear-history-btn">Clear Analysis History</button>
+        </section>
+
+        <!-- Account Information -->
+        <section class="panel" aria-labelledby="acct-heading">
+          <div class="panel-header">
+            <div>
+              <h2 id="acct-heading">Account &amp; Privacy Notice</h2>
+            </div>
+          </div>
+          <p id="acct-info" class="text-secondary text-sm mb-16"></p>
+          <div class="alert alert-info" style="margin:0">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+            <span>BAIT is an educational platform. Submitted messages and URLs are never fetched externally or shared with third parties.</span>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="../js/i18n.js?v=4"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/nav.js"></script>
+<script>
+(async function () {
+  if (!auth.requireAuth()) return;
+  const sess = auth.getUser();
+  if (sess) {
+    document.getElementById('user-avatar').textContent = sess.display_name ? sess.display_name[0].toUpperCase() : '?';
+    document.getElementById('user-name').textContent = sess.display_name || 'User';
+  }
+
+  try {
+    const user = await api.get('/api/v1/users/me');
+    let prefs = {};
+    try { prefs = await api.get('/api/v1/users/me/preferences'); } catch (e) {}
+
+    document.getElementById('loading').classList.add('hidden');
+    document.getElementById('content').classList.remove('hidden');
+
+    document.getElementById('pf-email').value = user.email || '';
+    document.getElementById('pf-name').value = user.display_name || user.full_name || '';
+    const created = user.created_at ? new Date(user.created_at).toLocaleDateString('en-IN', { month: 'long', day: 'numeric', year: 'numeric' }) : '';
+    if (created) document.getElementById('pf-member').textContent = 'Joined ' + created;
+    document.getElementById('acct-info').textContent = 'Account email: ' + (user.email || '—') + (created ? ' · Member since ' + created : '');
+
+    if (prefs.language) document.getElementById('pref-lang').value = prefs.language;
+    if (prefs.theme) document.getElementById('pref-theme').value = prefs.theme;
+    if (prefs.literacy_level) document.getElementById('pref-literacy').value = prefs.literacy_level;
+
+    document.getElementById('save-profile-btn').addEventListener('click', async function () {
+      const btn = this;
+      btn.disabled = true;
+      btn.textContent = 'Saving...';
+      const newName = document.getElementById('pf-name').value.trim();
+      try {
+        const updated = await api.put('/api/v1/users/me', { display_name: newName, full_name: newName });
+        const sessUser = auth.getUser() || {};
+        sessUser.display_name = updated.display_name || newName;
+        localStorage.setItem('bait_user', JSON.stringify(sessUser));
+        document.getElementById('user-avatar').textContent = sessUser.display_name ? sessUser.display_name[0].toUpperCase() : '?';
+        document.getElementById('user-name').textContent = sessUser.display_name || 'User';
+        window.showToast('Profile updated successfully.', 'success');
+      } catch (e) {
+        window.showToast(e.message || 'Failed to update profile.', 'error');
+      }
+      btn.disabled = false;
+      btn.textContent = window.i18n ? window.i18n.t('settings.saveProfile') : 'Save Profile';
+    });
+
+    document.getElementById('save-pref-btn').addEventListener('click', async function () {
+      const btn = this;
+      btn.disabled = true;
+      btn.textContent = 'Saving...';
+      const lang = document.getElementById('pref-lang').value;
+      const themeVal = document.getElementById('pref-theme').value;
+      const literacy = document.getElementById('pref-literacy').value;
+      try {
+        await api.put('/api/v1/users/me/preferences', {
+          language: lang,
+          theme: themeVal,
+          literacy_level: literacy,
+        });
+        if (window.i18n && typeof i18n.setLanguage === 'function') {
+          i18n.setLanguage(lang);
+        }
+        if (themeVal === 'system') {
+          localStorage.removeItem('bait_theme');
+          const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (prefersDark) document.documentElement.setAttribute('data-theme', 'dark');
+          else document.documentElement.removeAttribute('data-theme');
+          if (window.theme) window.theme.init();
+        } else if (window.theme) {
+          window.theme.set(themeVal);
+        }
+        window.showToast('Preferences saved successfully.', 'success');
+      } catch (e) {
+        window.showToast(e.message || 'Failed to save preferences.', 'error');
+      }
+      btn.disabled = false;
+      btn.textContent = window.i18n ? window.i18n.t('settings.savePreferences') : 'Save Preferences';
+    });
+
+    document.getElementById('clear-history-btn').addEventListener('click', async function () {
+      if (!window.confirm('Clear all analysis history? This action cannot be undone.')) return;
+      const btn = this;
+      btn.disabled = true;
+      try {
+        await api.del('/api/v1/users/me/analysis-history');
+        window.showToast('Analysis history cleared.', 'success');
+      } catch (e) {
+        window.showToast(e.message || 'Failed to clear history.', 'error');
+      }
+      btn.disabled = false;
+    });
+  } catch (err) {
+    document.getElementById('loading').innerHTML = '<div class="alert alert-danger">' + (err.message || 'Failed to load settings.') + '</div>';
+  }
+})();
+</script>
+</body>
+</html>

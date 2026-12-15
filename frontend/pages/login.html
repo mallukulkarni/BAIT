@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In — BAIT</title>
+  <link rel="stylesheet" href="../css/design-system.css?v=4">
+  <script src="../js/theme.js"></script>
+</head>
+<body>
+<div class="auth-page">
+  <header class="auth-topbar">
+    <a href="../index.html" class="navbar-brand">
+      <div class="brand-logo">B</div>
+      <div class="brand-name"><span>B</span>AIT</div>
+    </a>
+    <div class="navbar-actions">
+      <select class="lang-select" data-lang-select aria-label="Language">
+        <option value="en">EN</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिंदी</option>
+      </select>
+      <button class="icon-btn theme-toggle-btn" type="button" aria-label="Toggle color theme"></button>
+    </div>
+  </header>
+
+  <main class="auth-main">
+    <div class="auth-card">
+      <div class="auth-header">
+        <h1 class="auth-title" data-i18n="auth.login">Sign In</h1>
+        <p class="auth-subtitle">Access your cybersecurity dashboard, progress, and simulations.</p>
+      </div>
+
+      <div id="login-error" class="alert alert-danger hidden" role="alert"></div>
+      <div id="backend-warning" class="alert alert-warning hidden" role="status">
+        <span>Backend API is not responding on ports 8000 or 8001. Start the backend server using <strong>run.bat</strong> before signing in.</span>
+      </div>
+
+      <form id="login-form" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="email" data-i18n="auth.email">Email Address</label>
+          <input class="form-input" type="email" id="email" required autocomplete="email" placeholder="name@example.com">
+          <div class="form-error" id="email-error">Please enter a valid email address</div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="password" data-i18n="auth.password">Password</label>
+          <div style="position:relative">
+            <input class="form-input" type="password" id="password" required autocomplete="current-password" placeholder="Enter your password" style="padding-right:52px">
+            <button type="button" class="icon-btn" style="position:absolute;right:0;top:0;height:44px;width:44px;border-top-left-radius:0;border-bottom-left-radius:0" onclick="const p=document.getElementById('password');p.type=p.type==='password'?'text':'password'" aria-label="Toggle password visibility">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </button>
+          </div>
+          <div class="form-error" id="password-error">Password is required</div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full btn-lg" id="submit-btn" data-i18n="auth.login">Sign In</button>
+      </form>
+
+      <div class="auth-footer-text">
+        <span data-i18n="auth.noAccount">Don't have an account?</span>
+        <a href="./register.html" data-i18n="auth.register">Create Account</a>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="../js/i18n.js?v=4"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/nav.js"></script>
+<script>
+  if (auth.isLoggedIn()) window.location.href = './dashboard.html';
+  api.checkHealth().then(function (ok) {
+    if (!ok) document.getElementById('backend-warning').classList.remove('hidden');
+  });
+  document.getElementById('login-form').addEventListener('submit', async function (e) {
+    e.preventDefault();
+    const email = document.getElementById('email').value.trim();
+    const password = document.getElementById('password').value;
+    const errDiv = document.getElementById('login-error');
+    const btn = document.getElementById('submit-btn');
+    document.querySelectorAll('.form-error').forEach(el => el.classList.remove('visible'));
+    errDiv.classList.add('hidden');
+    let valid = true;
+    if (!auth.isValidEmail(email)) { document.getElementById('email-error').classList.add('visible'); valid = false; }
+    if (!password) { document.getElementById('password-error').classList.add('visible'); valid = false; }
+    if (!valid) return;
+    btn.disabled = true;
+    btn.innerHTML = '<span class="spinner"></span> Signing in…';
+    try {
+      const data = await api.loginWithForm(email, password);
+      auth.setSession(data.access_token, data.user);
+      window.location.href = './dashboard.html';
+    } catch (err) {
+      errDiv.textContent = err.message || 'Login failed.';
+      errDiv.classList.remove('hidden');
+    } finally {
+      btn.disabled = false;
+      btn.textContent = window.i18n ? window.i18n.t('auth.login') : 'Sign In';
+    }
+  });
+</script>
+</body>
+</html>

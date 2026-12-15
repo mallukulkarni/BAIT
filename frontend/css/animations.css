@@ -1,0 +1,299 @@
+/* ============================================================
+   BAIT Animations — animations.css
+   ============================================================ */
+
+/* ============================================================
+   Page Fade In
+   ============================================================ */
+@keyframes pageFadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.page-fade-in {
+  animation: pageFadeIn 0.5s ease both;
+}
+
+/* ============================================================
+   Card Hover
+   ============================================================ */
+.animate-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.animate-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(0,0,0,0.1), 0 4px 12px rgba(0,0,0,0.06);
+}
+
+/* ============================================================
+   Loading Spinner (standalone)
+   ============================================================ */
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ============================================================
+   Shimmer (skeleton loading)
+   ============================================================ */
+@keyframes shimmer {
+  0%   { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* ============================================================
+   Slide In
+   ============================================================ */
+@keyframes slideInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInDown {
+  from { opacity: 0; transform: translateY(-24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideInRight {
+  from { opacity: 0; transform: translateX(40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes slideInLeft {
+  from { opacity: 0; transform: translateX(-40px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+.animate-slide-up   { animation: slideInUp    0.5s ease both; }
+.animate-slide-down { animation: slideInDown  0.5s ease both; }
+
+/* Stagger helper classes */
+.delay-100 { animation-delay: 0.1s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+
+/* ============================================================
+   Pulse (attention)
+   ============================================================ */
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.5; }
+}
+
+.animate-pulse {
+  animation: pulse 2s cubic-bezier(0.4,0,0.6,1) infinite;
+}
+
+/* ============================================================
+   Bounce
+   ============================================================ */
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); animation-timing-function: cubic-bezier(0.8,0,1,1); }
+  50%       { transform: translateY(-10px); animation-timing-function: cubic-bezier(0,0,0.2,1); }
+}
+
+/* ============================================================
+   Scale in (modals, dropdowns)
+   ============================================================ */
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.2s ease both;
+}
+
+/* ============================================================
+   HERO 15-second SVG Animation
+   ============================================================ */
+
+/*
+  Timeline:
+   0 –  3s  Phase 1: BAIT Shield branding
+   3 –  6s  Phase 2: Fake SMS card slides in with red indicators
+   6 –  9s  Phase 3: Scanning / link-highlight animation
+   9 – 12s  Phase 4: Risk panel slides in
+  12 – 15s  Phase 5: Resolution — "Pause. Investigate. Stay Safe."
+  15s+      Holds final frame
+*/
+
+.hero-anim-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  aspect-ratio: 4 / 3;
+  margin: 0 auto;
+}
+
+/* --- Phase container --- */
+.anim-phase {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ---- Phase 1: Shield brand (0–3s) ---- */
+.anim-phase-1 {
+  animation: phase1Appear 15s linear forwards;
+}
+
+@keyframes phase1Appear {
+  0%   { opacity: 0; }
+  2%   { opacity: 1; }
+  20%  { opacity: 1; }     /* stays visible 0-3s (3/15 = 20%) */
+  23%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* ---- Phase 2: Fake SMS (3–6s) ---- */
+.anim-phase-2 {
+  animation: phase2Appear 15s linear forwards;
+}
+
+@keyframes phase2Appear {
+  0%   { opacity: 0; transform: translateY(20px); }
+  20%  { opacity: 0; transform: translateY(20px); }
+  23%  { opacity: 1; transform: translateY(0); }
+  40%  { opacity: 1; transform: translateY(0); }
+  43%  { opacity: 0; transform: translateY(-10px); }
+  100% { opacity: 0; }
+}
+
+/* ---- Phase 3: Scanning line (6–9s) ---- */
+.anim-phase-3 {
+  animation: phase3Appear 15s linear forwards;
+}
+
+@keyframes phase3Appear {
+  0%   { opacity: 0; }
+  40%  { opacity: 0; }
+  43%  { opacity: 1; }
+  60%  { opacity: 1; }
+  63%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* Scanning line within phase 3 */
+.scan-line {
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #FF6B00, #FFFFFF, #FF6B00, transparent);
+  animation: scanDown 15s linear forwards;
+}
+
+@keyframes scanDown {
+  0%   { top: 20%; opacity: 0; }
+  43%  { top: 20%; opacity: 0; }
+  45%  { top: 20%; opacity: 1; }
+  60%  { top: 80%; opacity: 1; }
+  63%  { top: 80%; opacity: 0; }
+  100% { top: 80%; opacity: 0; }
+}
+
+/* ---- Phase 4: Risk panel (9–12s) ---- */
+.anim-phase-4 {
+  animation: phase4Appear 15s linear forwards;
+}
+
+@keyframes phase4Appear {
+  0%   { opacity: 0; transform: translateX(30px); }
+  60%  { opacity: 0; transform: translateX(30px); }
+  63%  { opacity: 1; transform: translateX(0); }
+  80%  { opacity: 1; transform: translateX(0); }
+  83%  { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* ---- Phase 5: Resolution (12–15s+) ---- */
+.anim-phase-5 {
+  animation: phase5Appear 15s linear forwards;
+}
+
+@keyframes phase5Appear {
+  0%   { opacity: 0; transform: scale(0.95); }
+  80%  { opacity: 0; transform: scale(0.95); }
+  83%  { opacity: 1; transform: scale(1); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+/* Blinking warning dot */
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.warning-dot {
+  animation: blink 1s ease-in-out infinite;
+}
+
+/* Warning pulse ring */
+@keyframes warningRing {
+  0%   { transform: scale(1); opacity: 0.6; }
+  100% { transform: scale(2.5); opacity: 0; }
+}
+
+.warning-ring {
+  animation: warningRing 1.4s ease-out infinite;
+}
+
+/* ============================================================
+   Progress bar fill animation
+   ============================================================ */
+@keyframes progressFill {
+  from { width: 0; }
+}
+
+.animate-progress .progress-bar-fill {
+  animation: progressFill 1.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* ============================================================
+   Floating badge (hero visual enhancement)
+   ============================================================ */
+@keyframes floatUp {
+  0%   { transform: translateY(0px); }
+  50%  { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+.animate-float {
+  animation: floatUp 3s ease-in-out infinite;
+}
+
+/* ============================================================
+   prefers-reduced-motion — disable all animations
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  /* For the hero animation, jump straight to final frame */
+  .anim-phase-1,
+  .anim-phase-2,
+  .anim-phase-3,
+  .anim-phase-4 {
+    opacity: 0 !important;
+    display: none !important;
+  }
+
+  .anim-phase-5 {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .scan-line {
+    display: none !important;
+  }
+}

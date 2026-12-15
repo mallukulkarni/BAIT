@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Learn Cyber Safety — BAIT</title>
+  <link rel="stylesheet" href="../css/design-system.css?v=4">
+  <script src="../js/theme.js"></script>
+</head>
+<body>
+<header class="navbar">
+  <div class="navbar-inner">
+    <a href="../index.html" class="navbar-brand">
+      <div class="brand-logo">B</div>
+      <div class="brand-name"><span>B</span>AIT</div>
+    </a>
+    <div class="navbar-actions">
+      <select class="lang-select" data-lang-select aria-label="Language">
+        <option value="en">EN</option>
+        <option value="kn">ಕನ್ನಡ</option>
+        <option value="hi">हिंदी</option>
+      </select>
+      <button class="icon-btn theme-toggle-btn" type="button" aria-label="Toggle theme"></button>
+      <button class="icon-btn hamburger" type="button" data-sidebar-toggle aria-label="Open navigation menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="dashboard-layout">
+  <aside class="sidebar" aria-label="Workspace navigation">
+    <a href="../index.html" class="sidebar-brand">
+      <span class="sidebar-brand-mark">B</span>
+      <span>BAIT Security</span>
+    </a>
+    <span class="sidebar-section-label">Workspace</span>
+    <a href="./dashboard.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+      <span data-i18n="dash.overview">Overview</span>
+    </a>
+    <a href="./analyzer.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <span data-i18n="nav.analyzer">Scam Analyzer</span>
+    </a>
+    <a href="./simulator.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+      <span data-i18n="nav.simulator">Scam Simulator</span>
+    </a>
+    <a href="./skills.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+      <span data-i18n="skills.title">My Skills</span>
+    </a>
+    <a href="./learn.html" class="sidebar-item active">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+      <span data-i18n="nav.learn">Learn</span>
+    </a>
+    <a href="./progress.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+      <span data-i18n="progress.title">My Progress</span>
+    </a>
+    <a href="./settings.html" class="sidebar-item">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9c.26.6.77 1.05 1.39 1.18l.12.02H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
+      <span data-i18n="settings.title">Settings</span>
+    </a>
+    <div class="sidebar-spacer"></div>
+    <div class="sidebar-footer nav-show-auth hidden">
+      <div class="sidebar-user">
+        <div class="sidebar-avatar" id="user-avatar">?</div>
+        <span class="sidebar-username" id="user-name">User</span>
+      </div>
+      <a href="#" class="sidebar-item" data-logout>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+        <span data-i18n="nav.logout">Logout</span>
+      </a>
+    </div>
+  </aside>
+
+  <main class="dashboard-main">
+    <div class="dashboard-shell">
+      <header class="page-header">
+        <div>
+          <h1 data-i18n="learn.title">Cybersecurity Lessons</h1>
+          <p>Structured, practical guides to help you recognize threats and protect your accounts.</p>
+        </div>
+        <span class="badge badge-neutral">12 Modules</span>
+      </header>
+
+      <section class="panel">
+        <div class="tabs" id="cat-tabs" style="margin-bottom:24px">
+          <button class="tab-btn active" type="button" onclick="filterCat(null, this)" data-i18n="learn.allTopics">All Topics</button>
+        </div>
+        <div id="lessons-loading" style="text-align:center;padding:48px">
+          <span class="spinner spinner-lg"></span>
+        </div>
+        <div id="lessons-grid" class="grid-3"></div>
+      </section>
+    </div>
+
+    <!-- Lesson Detail Modal -->
+    <div class="modal-overlay" id="lesson-modal" role="dialog" aria-modal="true" aria-labelledby="lm-title">
+      <div class="modal">
+        <div class="modal-header">
+          <h2 id="lm-title" style="font-size:1.35rem;margin:0"></h2>
+          <button class="icon-btn" type="button" onclick="closeModal()" aria-label="Close lesson modal">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+          </button>
+        </div>
+
+        <div style="display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap">
+          <span class="badge badge-orange" id="lm-cat"></span>
+          <span class="badge badge-neutral" id="lm-diff"></span>
+          <span class="badge badge-neutral" id="lm-time"></span>
+        </div>
+
+        <div id="lm-content" style="font-size:15px;line-height:1.75;white-space:pre-wrap;margin-bottom:20px;color:var(--text-primary)"></div>
+
+        <div class="analysis-subpanel mb-16" id="lm-warnings-section">
+          <h4 style="color:var(--danger)" data-i18n="learn.warningSignsTitle">Warning Signs</h4>
+          <ul id="lm-warnings" style="display:grid;gap:8px"></ul>
+        </div>
+
+        <div class="analysis-subpanel mb-16" id="lm-actions-section" style="background:var(--success-bg);border-color:var(--success-border)">
+          <h4 style="color:var(--success)" data-i18n="learn.recommendedActions">Recommended Actions</h4>
+          <ul id="lm-actions" style="display:grid;gap:8px"></ul>
+        </div>
+
+        <div class="mb-24" id="lm-example-section">
+          <h4 style="font-size:0.85rem;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:8px" data-i18n="learn.practicalExample">Practical Example</h4>
+          <div class="scenario-message" id="lm-example"></div>
+        </div>
+
+        <!-- Quiz -->
+        <div id="lm-quiz-section" class="hidden analysis-subpanel mb-24" style="background:var(--card-bg)">
+          <h4 style="margin-bottom:14px" data-i18n="learn.quiz">Quick Knowledge Check</h4>
+          <div id="lm-quiz"></div>
+          <button class="btn btn-primary mt-12" type="button" id="quiz-submit-btn" onclick="submitQuiz()">Submit Quiz</button>
+          <div id="quiz-result" class="hidden mt-12"></div>
+        </div>
+
+        <div style="display:flex;gap:12px;flex-wrap:wrap;padding-top:16px;border-top:1px solid var(--border)">
+          <button class="btn btn-primary" type="button" id="lm-complete-btn" onclick="markComplete()" data-i18n="btn.markComplete">Mark Complete</button>
+          <button class="btn btn-secondary" type="button" onclick="closeModal()" data-i18n="btn.cancel">Close</button>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="../js/i18n.js?v=4"></script>
+<script src="../js/auth.js"></script>
+<script src="../js/api.js"></script>
+<script src="../js/nav.js"></script>
+<script>
+let allLessons = [];
+let currentFilter = null;
+let currentLessonId = null;
+let currentQuizQuestions = [];
+let quizEvaluated = false;
+
+(function initUserBadge() {
+  const user = auth.getUser();
+  if (user) {
+    const avatar = document.getElementById('user-avatar');
+    const nameEl = document.getElementById('user-name');
+    if (avatar) avatar.textContent = user.display_name ? user.display_name[0].toUpperCase() : '?';
+    if (nameEl) nameEl.textContent = user.display_name || 'User';
+  }
+})();
+
+async function loadLessons() {
+  try {
+    const cats = await api.get('/api/v1/learn/categories');
+    const tabsDiv = document.getElementById('cat-tabs');
+    cats.forEach(function (c) {
+      const btn = document.createElement('button');
+      btn.className = 'tab-btn';
+      btn.type = 'button';
+      btn.textContent = c.label + ' (' + c.lesson_count + ')';
+      btn.onclick = function () { filterCat(c.name, btn); };
+      tabsDiv.appendChild(btn);
+    });
+    allLessons = await api.get('/api/v1/learn/lessons');
+    renderLessons(allLessons);
+    document.getElementById('lessons-loading').classList.add('hidden');
+    const requestedLesson = Number(new URLSearchParams(window.location.search).get('lesson'));
+    if (Number.isInteger(requestedLesson) && allLessons.some(function (lesson) { return lesson.id === requestedLesson; })) {
+      openLesson(requestedLesson);
+    }
+  } catch (err) {
+    document.getElementById('lessons-loading').innerHTML = '<div class="alert alert-danger">Failed to load lessons: ' + err.message + '</div>';
+  }
+}
+
+function filterCat(cat, btn) {
+  currentFilter = cat;
+  document.querySelectorAll('#cat-tabs .tab-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  const filtered = cat ? allLessons.filter(l => l.category === cat) : allLessons;
+  renderLessons(filtered);
+}
+
+function renderLessons(lessons) {
+  const grid = document.getElementById('lessons-grid');
+  grid.innerHTML = '';
+  if (!lessons.length) {
+    grid.innerHTML = '<div class="empty-state"><h3>No lessons found</h3><p>Select another topic category above.</p></div>';
+    return;
+  }
+  lessons.forEach(function (l) {
+    const completed = l.completed === true;
+    const card = document.createElement('article');
+    card.className = 'lesson-card' + (completed ? ' completed' : '');
+    card.tabIndex = 0;
+    card.setAttribute('role', 'button');
+    card.onclick = function () { openLesson(l.id); };
+    card.onkeydown = function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openLesson(l.id); } };
+    card.innerHTML =
+      '<div>' +
+        '<div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:10px">' +
+          '<span class="badge badge-orange">' + l.category.replace(/_/g, ' ') + '</span>' +
+          '<span class="badge badge-neutral">' + l.difficulty + '</span>' +
+        '</div>' +
+        '<h3>' + l.title + '</h3>' +
+      '</div>' +
+      '<div style="display:flex;justify-content:space-between;align-items:center;padding-top:12px;border-top:1px solid var(--border)">' +
+        '<span class="text-secondary" style="font-size:13px">' + l.estimated_minutes + ' min read</span>' +
+        (completed ? '<span class="badge badge-success">Completed</span>' : '<span style="font-size:13px;font-weight:600;color:var(--orange)">Open →</span>') +
+      '</div>';
+    grid.appendChild(card);
+  });
+}
+
+async function openLesson(id) {
+  currentLessonId = id;
+  try {
+    const l = await api.get('/api/v1/learn/lessons/' + id);
+    document.getElementById('lm-title').textContent = l.title;
+    document.getElementById('lm-cat').textContent = l.category.replace(/_/g, ' ');
+    document.getElementById('lm-diff').textContent = l.difficulty;
+    document.getElementById('lm-time').textContent = l.estimated_minutes + ' min';
+    document.getElementById('lm-content').textContent = l.content;
+
+    const wl = document.getElementById('lm-warnings');
+    wl.innerHTML = '';
+    (l.warning_signs || []).forEach(function (w) {
+      wl.innerHTML += '<li style="font-size:14px;display:flex;align-items:flex-start;gap:8px;color:var(--text-primary)"><span style="color:var(--danger);font-weight:700">•</span><span>' + w + '</span></li>';
+    });
+
+    const al = document.getElementById('lm-actions');
+    al.innerHTML = '';
+    (l.recommended_actions || []).forEach(function (a) {
+      al.innerHTML += '<li style="font-size:14px;display:flex;align-items:flex-start;gap:8px;color:var(--text-primary)"><span style="color:var(--success);font-weight:700">✓</span><span>' + a + '</span></li>';
+    });
+
+    document.getElementById('lm-example').textContent = l.practical_example || '';
+
+    currentQuizQuestions = l.quiz_questions || [];
+    quizEvaluated = false;
+    const quizDiv = document.getElementById('lm-quiz');
+    const quizSection = document.getElementById('lm-quiz-section');
+    document.getElementById('quiz-result').classList.add('hidden');
+    document.getElementById('quiz-submit-btn').classList.remove('hidden');
+
+    if (currentQuizQuestions.length) {
+      quizSection.classList.remove('hidden');
+      quizDiv.innerHTML = '';
+      currentQuizQuestions.forEach(function (q, qi) {
+        let h = '<fieldset class="mb-16 quiz-question" style="border:0;padding:0"><legend style="font-weight:600;font-size:14px;margin-bottom:8px;color:var(--text-primary)">' + (qi + 1) + '. ' + q.question + '</legend>';
+        q.options.forEach(function (o, oi) {
+          h += '<label class="quiz-option"><input type="radio" name="quiz-' + qi + '" value="' + oi + '"><span>' + o.text + '</span><span class="answer-state" aria-live="polite"></span></label>';
+        });
+        h += '</fieldset>';
+        quizDiv.innerHTML += h;
+      });
+      quizDiv.querySelectorAll('input[type="radio"]').forEach(function (radio) {
+        radio.addEventListener('change', function () {
+          document.querySelectorAll('input[name="' + radio.name + '"]').forEach(function (input) {
+            input.closest('.quiz-option').classList.toggle('selected', input.checked);
+          });
+          const validation = document.getElementById('quiz-validation');
+          if (validation) validation.textContent = '';
+        });
+      });
+    } else {
+      quizSection.classList.add('hidden');
+    }
+
+    if (l.completed) {
+      document.getElementById('lm-complete-btn').textContent = '✓ Completed';
+      document.getElementById('lm-complete-btn').disabled = true;
+    } else {
+      document.getElementById('lm-complete-btn').textContent = window.i18n ? window.i18n.t('btn.markComplete') : 'Mark Complete';
+      document.getElementById('lm-complete-btn').disabled = false;
+    }
+    document.getElementById('lesson-modal').classList.add('open');
+  } catch (err) {
+    if (window.showToast) window.showToast('Failed to load lesson: ' + err.message, 'error');
+  }
+}
+
+function closeModal() {
+  document.getElementById('lesson-modal').classList.remove('open');
+}
+document.getElementById('lesson-modal').addEventListener('click', function (e) {
+  if (e.target === this) closeModal();
+});
+
+function submitQuiz() {
+  if (quizEvaluated || !currentQuizQuestions.length) return;
+  const unanswered = currentQuizQuestions.findIndex(function (_, qi) {
+    return !document.querySelector('input[name="quiz-' + qi + '"]:checked');
+  });
+  if (unanswered !== -1) {
+    let validation = document.getElementById('quiz-validation');
+    if (!validation) {
+      validation = document.createElement('p');
+      validation.id = 'quiz-validation';
+      validation.className = 'quiz-validation';
+      validation.setAttribute('role', 'alert');
+      document.getElementById('lm-quiz').prepend(validation);
+    }
+    validation.textContent = 'Please answer every question before submitting.';
+    const input = document.querySelector('input[name="quiz-' + unanswered + '"]');
+    if (input) input.focus();
+    return;
+  }
+  quizEvaluated = true;
+  let correct = 0;
+  currentQuizQuestions.forEach(function (q, qi) {
+    const selected = document.querySelector('input[name="quiz-' + qi + '"]:checked');
+    if (selected) {
+      const idx = parseInt(selected.value, 10);
+      if (q.options[idx] && q.options[idx].is_correct) correct++;
+    }
+  });
+  const pct = currentQuizQuestions.length ? Math.round((correct / currentQuizQuestions.length) * 100) : 0;
+  document.getElementById('quiz-result').innerHTML =
+    '<div class="alert ' + (pct >= 50 ? 'alert-success' : 'alert-warning') + '">You answered ' + correct + ' of ' + currentQuizQuestions.length + ' correctly (' + pct + '%).</div>';
+  document.getElementById('quiz-result').classList.remove('hidden');
+  document.getElementById('quiz-submit-btn').classList.add('hidden');
+
+  currentQuizQuestions.forEach(function (q, qi) {
+    q.options.forEach(function (o, oi) {
+      const radio = document.querySelector('input[name="quiz-' + qi + '"][value="' + oi + '"]');
+      if (radio) {
+        const label = radio.closest('.quiz-option');
+        if (o.is_correct) {
+          label.classList.add('is-correct');
+          label.querySelector('.answer-state').textContent = 'Correct';
+        } else if (radio.checked) {
+          label.classList.add('is-wrong');
+          label.querySelector('.answer-state').textContent = 'Your choice';
+        }
+        radio.disabled = true;
+      }
+    });
+  });
+}
+
+async function markComplete() {
+  if (currentQuizQuestions.length && !quizEvaluated) {
+    document.getElementById('quiz-result').innerHTML = '<p class="quiz-validation" role="alert">Please complete the quick quiz before marking this lesson complete.</p>';
+    document.getElementById('quiz-result').classList.remove('hidden');
+    document.getElementById('lm-quiz-section').scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    return;
+  }
+  if (!auth.isLoggedIn()) {
+    if (window.showToast) window.showToast('Please sign in to save lesson completion.', 'error');
+    return;
+  }
+  const quizScore = currentQuizQuestions.length ? calculateQuizScore() : null;
+  try {
+    await api.post('/api/v1/learn/progress', { lesson_id: currentLessonId, completed: true, quiz_score: quizScore });
+    document.getElementById('lm-complete-btn').textContent = '✓ Completed';
+    document.getElementById('lm-complete-btn').disabled = true;
+    if (window.showToast) window.showToast('Lesson marked as complete!');
+    allLessons = await api.get('/api/v1/learn/lessons');
+    const filtered = currentFilter ? allLessons.filter(l => l.category === currentFilter) : allLessons;
+    renderLessons(filtered);
+  } catch (err) {
+    if (window.showToast) window.showToast('Failed to save progress: ' + err.message, 'error');
+  }
+}
+
+function calculateQuizScore() {
+  let correct = 0;
+  currentQuizQuestions.forEach(function (q, qi) {
+    const selected = document.querySelector('input[name="quiz-' + qi + '"]:checked');
+    if (selected) {
+      const idx = parseInt(selected.value, 10);
+      if (q.options[idx] && q.options[idx].is_correct) correct++;
+    }
+  });
+  return currentQuizQuestions.length ? Math.round((correct / currentQuizQuestions.length) * 100) : 0;
+}
+
+loadLessons();
+</script>
+</body>
+</html>
